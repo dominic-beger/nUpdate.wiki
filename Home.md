@@ -1,7 +1,7 @@
 Welcome to the nUpdate wiki!
 
 What do I need to use nUpdate for my applications?
-* An application written in VB.NET, C# or J#.
+* An application written in VB.NET, C# or shortly said: .NET.
 * A FTP-Server
 * A PC running Windows Vista or higher
 
